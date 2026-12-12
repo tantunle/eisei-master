@@ -1,0 +1,1 @@
+Upload all three web files to existing repository root. Back up JSON first. Open online once, then test airplane mode. Exam date defaults to February 15; edit in daily screen. 246 inherited questions, 516 inherited flashcards; not independently validated.
