@@ -1,1 +1,1 @@
-Upload all three web files to existing repository root. Back up JSON first. Open online once, then test airplane mode. Exam date defaults to February 15; edit in daily screen. 246 inherited questions, 516 inherited flashcards; not independently validated.
+Upload all files to GitHub Pages. Open HTTPS URL in Safari, Share > Add to Home Screen. First open online to cache. 30 lessons, 246 inherited questions, 532 flashcards. Original 2025 scan included; no verified answer key. Editorial content, verify law before exam.
